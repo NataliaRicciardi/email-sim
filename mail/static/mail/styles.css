@@ -1,0 +1,62 @@
+textarea {
+    min-height: 400px;
+}
+
+button {
+    border: 1px solid rgb(185, 185, 185);
+    border-radius: 4px;
+}
+
+.email-case {
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 3px;
+    margin: 3px;
+    display: flex;
+}
+
+.email-case:hover {
+    background-color: rgb(233, 233, 233);
+}
+
+.email-address {
+    font-weight: bold;
+}
+
+.email-subject {
+    flex-grow: 1;
+    margin: 0 10px;
+}
+
+.email-date {
+    text-align: right;
+    color: rgb(90, 90, 90);
+}
+
+.email-case.read {
+    background-color: rgb(219, 225, 228);
+}
+
+.email-case.read:hover {
+    background-color: rgb(204, 210, 212);
+}
+
+.email-header {
+    font-weight: bold;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgb(212, 212, 212);
+}
+
+.email-header #from,
+.email-header #to,
+.email-header #subject,
+.email-header #timestamp {
+    font-weight: normal;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 5px;
+}
